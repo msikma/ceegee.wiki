@@ -1,6 +1,3 @@
-Sources
---------
-
 This couldn't have been built without the excellent information available online on C programming in general and MSDOS programming in particular.
 
 * [DJGPP VGA access](http://www.delorie.com/djgpp/doc/brennan/brennan_access_vga.html)
