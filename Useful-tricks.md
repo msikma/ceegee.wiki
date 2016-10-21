@@ -6,6 +6,6 @@ To get good quality on Youtube and other places, it's necessary to upscale the c
 
 I use the following `ffmpeg` command to upscale a video for Youtube:
 
-    ffmpeg -i in.avi -vf scale=iw\*8:ih\*8 out.mp4
+    ffmpeg -i in.avi -vf scale=iw*8:ih*8 out.mp4
 
 This creates a 4x upscaled video using nearest neighbor.
