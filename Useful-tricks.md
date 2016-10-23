@@ -9,3 +9,11 @@ I use the following `ffmpeg` command to upscale a video for Youtube:
     ffmpeg -i in.avi -vf scale=iw*8:ih*8 out.mp4
 
 This creates a 4x upscaled video using nearest neighbor.
+
+## Generating assembly code
+
+When optimizing for speed, it's usually helpful to look at generated assembly code. To do so with DJGPP, use something like the following command:
+
+    gcc -c -g -Wa,-a,-ad file.c > file.lst
+
+This will create a `file.lst` output file that contains the assembly and the original C code for inspection.
