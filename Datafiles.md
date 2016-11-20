@@ -1,5 +1,4 @@
-Data types
-==========
+## Data types
 
 `dat` files support the following data types:
 
