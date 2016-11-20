@@ -16,3 +16,4 @@ This ensures the best quality for images within the confines of 12 bit colors.
 
 Palette entries 254, 253 and 252 are reserved for the standard text colors. (255 is reserved for black.) Ensure that images don't use those four color table entries, because they will be overwritten.
 
+![Photoshop palette example](http://i.imgur.com/wduJ5a9.png)
